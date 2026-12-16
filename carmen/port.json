@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "name": "carmen.zip",
+  "items": ["Carmen Sandiego.sh", "carmen"],
+  "items_opt": [],
+  "attr": {
+    "title": "Where in the World is Carmen Sandiego (port)",
+    "porter": "Zacmario",
+    "desc": "LOVE 11.5 port of the Apple IIe game, built from your own disk images. Original songs, roster and Hall of Fame included.",
+    "inst": "Copy 'Carmen Sandiego.sh' and the 'carmen' folder into ports/. First start asks you to press a button for each action.",
+    "genres": ["adventure"],
+    "image": {},
+    "rtr": true,
+    "exp": false,
+    "runtime": "love_11.5",
+    "reqs": []
+  }
+}
